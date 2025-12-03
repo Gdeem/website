@@ -15,8 +15,6 @@ services:
       - "3000:3000"
     container_name: gdeem_website_web
     tty: true
-    networks:
-      - app-network
 
 volumes:
   bundle-data:
