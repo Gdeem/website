@@ -1,0 +1,54 @@
+<div class="carousel-wrap">
+  <div id="carouselExampleIndicators" class="carousel slide carousel-fade carousel-bg-style" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner carousel-item-wrap">
+      <div class="carousel-item active" data-bs-interval="2000">
+        <%= link_to image_tag('top-image1.jpg', class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"..."), 'https://www.yamaha-motor.co.jp/mc/' %>
+      </div>
+      <div class="carousel-item" data-bs-interval="2000">
+        <%= link_to image_tag('top-image2.jpg', class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"..."), 'https://www.ysgear.co.jp/mc/oil/school/' %>
+      </div>
+      <div class="carousel-item" data-bs-interval="2000">
+        <%= link_to image_tag('top-image3.jpg', class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"..."), 'https://www.ysgear.co.jp/Products/List/index/class2/41000/class3/41100/class4/41140/cat/04/?utm_source=ysp-shop.com&utm_medium=referral&utm_campaign=YAD_bnr_202211' %>
+      </div>
+    </div>
+    <button class="carousel-control-prev d-none" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next d-none" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- ====== Access Section ====== -->
+  <!-- Displayed In min-width 561px ここから -->
+  <div class="horizontal-card pc">
+    <div class="card mb-3">
+      <div class="row g-0">
+        <!-- StoreImage -->
+        <div class="col-md-4">
+          <%= image_tag 'mocup_image4.jpg', class: "d-block w-100", alt:"..." %>
+        </div>
+        <!-- StoreIntroduction -->
+        <div class="col-md-8">
+          <div class="card-body">
+            <h3 class="card-title">GDEEM MOTORCYCLES</h3>
+            <li>神奈川県川崎市多摩区生田8-17-10</li>
+            <p class="card-text">TEL:044-931-2102</p>
+            <p class="card-text">営業時間 11:00~19:00</p>
+          </div>
+        </div>
+        <!-- link to AccessPage Button -->
+        <button type="button" class="btn btn-secondary">
+          <%= link_to '詳しくはこちら', homes_about_path %>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- Displayed In min-width 561px ここまで -->
+</div>

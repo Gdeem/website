@@ -8,3 +8,298 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+/* ====== Reset CSS ====== */
+li {list-style-type: none;}
+
+a {text-decoration: none;}
+a,a:hover,a:visited {
+  color: inherit;
+}
+
+/* ====== BASE STYLE ====== */
+.content-width {
+  max-width : 1140px;
+  padding-left : 50px;
+  padding-right : 50px;
+  margin-left : auto;
+  margin-right : auto;
+  position : relative;
+}
+
+.contents-tidy {
+  display : flex;
+  justify-content : space-between;
+}
+
+.btn-right {
+  display: block;
+  margin-left: auto;
+}
+/*=====================
+        header
+======================*/
+.header {
+  display: flex;
+  position: fixed;
+  justify-content: space-between;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 100;
+  /* ------ nesting ------- */
+  .logo {
+    margin: 12px;
+  }
+  .header-title {
+    color: white;
+    font-weight: bold;
+  }
+  .header-nav-item {
+    color: white;
+  }
+}
+
+.header-nav-item-box a:hover {
+  color: #24d45b;
+  text-decoration: none;
+}
+.header-nav-item {
+  display : block;
+  font-family : 'Lato',sans-serif;
+  font-weight : bold;
+  text-align : center;
+  line-height : 1.1;
+}
+.header-nav-item span {
+  font-size : 10px;
+  font-family : 'Noto Sans JP', sans-serif;
+}
+.header-nav-item.current {
+  color : #f79314;
+}
+
+/*  hamburger-menu  */
+#menu-btn-check {
+  display : none;
+}
+.navber-profile-icons {
+  margin-right: 40px;
+}
+.hamburger-menu {
+  display : flex;
+}
+.header-nav-hamburger {
+  cursor: pointer;
+  display : block;
+  position : relative;
+  width : 30px;
+  height : 21px;
+  z-index : 10;
+  margin: 12px;
+}
+
+/*  hamburger-line  */
+.header-nav-hamburger-line {
+  position : absolute;
+  top : 50%;
+  width : 100%;
+  height : 3px;
+  background-color : white;
+  transform : translate(0, -50%);
+  border-radius : 10px;
+  transition : top 0.2s, transform 0.2s, opacity 0.3s;
+}
+.header-nav-hamburger-line:first-child {
+  top : 0;
+}
+.header-nav-hamburger-line:last-child {
+  top : 100%;
+}
+
+/*  hamburger-line => cross  */
+#menu-btn-check:checked ~ .is-active .header-nav-hamburger-line {
+  will-change : top;
+  transform : translate(20px, -50%);
+  opacity : 0;
+}
+#menu-btn-check:checked ~ .is-active .header-nav-hamburger-line:first-child {
+  top : 50%;
+  transform : translate(0, -50%) rotate(45deg);
+  opacity : 1
+}
+#menu-btn-check:checked ~ .is-active .header-nav-hamburger-line:last-child {
+  top : 50%;
+  transform : translate(0, -50%) rotate(-45deg);
+  opacity : 1
+}
+
+/*  scroll screen contents */
+.header-nav-list {
+  overflow-y: scroll;
+  position: fixed;
+  top: 46px;
+  left: 100%;
+  width: 100%;
+  display: block;
+  padding-top: 20px;
+  padding-bottom: 75px;
+  transition: transform 0.5s;
+  z-index: 99;
+  background-color: rgba(0, 0, 0, 0.8);
+  -webkit-overflow-scrolling: touch;
+}
+#menu-btn-check:checked ~ .header-nav-list.is-active.menu-btn {
+  transform : translate3d(-100%, 0, 0);
+}
+.menu-btn .contents-tidy {
+  display : block;
+}
+.header-nav-item {
+  font-size : 16px;
+  letter-spacing : 5px;
+  color : white;
+  padding : 20px 0;
+}
+.header-nav-item.current {
+  color : white;
+}
+.header-nav-item span {
+  display : block;
+  color : #f79314;
+  font-size : 12px;
+  margin-top : 10px;
+  letter-spacing : 2px;
+}
+.header-nav-list li + li {
+  margin-left : 0;
+}
+.header-nav-list li + li:last-child {
+  margin-left : 0;
+}
+.header-btn-outline {
+  margin-top : 20px;
+}
+.header-btn {
+  margin : 0 auto;
+  width : 250px;
+}
+.link-btn.menu {
+  height : 60px;
+  font-size : 16px;
+}
+/* ====== Responsive Design ====== */
+@media screen and (max-width: 560px) {
+  /* ------ Access Section ------ */
+  .navber-right.pc {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 561px) {
+  .navber-right.sp {
+    display: none;
+  }
+
+  .header {
+    justify-content: space-around;
+  }
+  .navber-right.pc {
+    margin: auto 0;
+    /* ------ nesting ------ */
+    .contents-tidy {
+      margin-bottom: initial;
+    }
+    .header-nav-item-box {
+      margin: 0 10px;
+      span {
+        margin-top: initial;
+      }
+    }
+    .header-nav-item {
+      font-size: 14px;
+      padding: initial;
+      line-height: 0.7;
+    }
+  }
+}
+/* ====== footer ====== */
+.footer-bgc {
+  background-color: #525252;
+}
+.footer-style {
+  color :#f8d7da;
+  padding-top: 20px;
+  padding-bottom: 18px;
+}
+.footer-left {
+  text-align: center;
+}
+.footer-right {
+  margin-right: 20px;
+  font-size: clamp(12px, 4.0vw, 20px);
+  white-space: nowrap;
+}
+.footer-right a {
+  display: block;
+  color: inherit;
+}
+.footer-right > a + a {
+  margin-top: 10px;
+}
+.footer-logo {
+  text-align: center;
+  margin-bottom: 12px;
+}
+.copy-light-text {
+  font-size: clamp(8px, 3.4vw, 28px);
+  color: white;
+  margin-bottom: initial;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+/* ====== Bootstrap Card Custum ====== */
+.horizontal-card {
+  background-color: rgb(0 0 0 / 0.85);
+  /* ------ nesting ------ */
+  .card {
+    max-width: 540px;
+    padding: 8px;
+    background-color: initial;
+    margin: 0 auto;
+    border: none;
+    button {
+      color: white;
+    }
+  }
+  .row {
+    justify-content: center;
+  }
+  .col-md-4 {
+    width: 40%; margin: auto 0;
+    img {
+      border-radius: 20px;
+      border: ridge;
+    }
+  }
+  .col-md-8 {
+    width: 50%;
+    white-space: nowrap;
+    color: white;
+  }
+  .card-title {
+    font-size: clamp(16px, 5.5vw, 28px);
+    font-weight: bold;
+  }
+  .card-body {
+    li {
+      font-size: clamp(12px, 3.8vw, 17px);
+    }
+    li:nth-of-type(2) {
+      text-align: right;
+    }
+  }
+  .card-text {
+    font-size: clamp(12px, 3.8vw, 18px);
+    margin-bottom: initial;
+  }
+}

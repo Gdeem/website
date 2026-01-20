@@ -1,1 +1,157 @@
-<p>サンプル</p>
+<%= render 'shared/carousel' %>
+
+<!-- ====== Access Section ====== -->
+<!-- Displayed In max-width 560px ここから -->
+<div class="horizontal-card sp">
+  <div class="card mb-3">
+    <div class="row g-0">
+      <!-- StoreImage -->
+      <div class="col-md-4">
+        <%= image_tag 'mocup_image4.jpg', class: "d-block w-100", alt:"..." %>
+      </div>
+      <!-- StoreIntroduction -->
+      <div class="col-md-8">
+        <div class="card-body">
+          <h3 class="card-title">GDEEM <br>MOTOR CYCLES</h3>
+          <li>神奈川県川崎市多摩区</li>
+          <li>生田8-17-10</li>
+          <p class="card-text">TEL:044-931-2102</p>
+          <p class="card-text">営業時間 11:00~19:00</p>
+        </div>
+      </div>
+    </div>
+    <!-- link to AccessPage Button -->
+    <button type="button" class="btn btn-secondary">
+      <%= link_to '詳しくはこちら', homes_about_path %>
+    </button>
+  </div>
+</div>
+<!-- Displayed In max-width 560px ここまで -->
+
+<!-- ====== Important Notice Section ====== -->
+<div class="notice-section-wrap">
+  <h3>重要なお知らせ</h3>
+  <h5>当店は「BikeShopLoop」から改称いたすこととなりました。<br>
+      現在、店舗名を熟慮している状況でございます。<br>
+      店舗名が決まり次第、Webサイトにてご報告させていただきます。<br>
+      今後も変わらぬ御愛顧を賜りますよう何卒お願い申し上げます。
+  </h5>
+</div>
+
+<div class="concept-section-wrap">
+  <!-- Concept -->
+  <li class="header-nav-item-box">
+    <div class="header-nav-item hover-opacity">
+      <span>CONCEPT</span>
+      <br>
+      当店について
+    </div>
+  </li>
+  <div class="flow-chart-section-wrap">
+    <ul class="flow-chart-contents">
+      <li>
+        <dl>
+          <dt>大切なバイクを長く乗っていただくために</dt>
+          <dd>当店ではお客さまの立場に立ち、お客さまの車両にとって何が必要なのかを丁寧に見させていただきます。そうしてわかった事をお客様に理解していただけるようじっくりと説明させていただきます。普段のメンテナンスから車検・カスタムなどなんでもお気軽にご相談ください！</dd>
+        </dl>
+      </li>
+      <li>
+        <dl>
+          <dt>国家資格保有の工場長がいます！</dt>
+          <dd>50ccスクーターから、大型バイクまで様々な案件を経験してきた工場長。メンテナンスや車検対応はもちろんのこと、豊富なパーツの知識を持っています!「バイクのメンテナンスってどうすればいいんだろう？」「こういうパーツを付けてみたい!」など、バイクに関することであれば何でも気軽に相談してください！</dd>
+        </dl>
+      </li>
+      <li>
+        <dl>
+          <dt>カスタム大歓迎！</dt>
+          <dd>使い勝手を良くしたい！外観をかっこよくしたい！もっとキビキビ走る様にしたい！などお客さまのバイクをより良くするためのお手伝いをさせていただきます！少しでも気になる事があれば気軽にご相談ください！<br>注意)保安基準をクリアしていない、安全性を損なう危険性があるなど当店の規定に沿えない作業はお断りさせていただく事がございます。ご了承ください。</dd>
+        </dl>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- ====== maintenance Section ====== -->
+<div class="maintenance-section-wrap">
+  <li class="header-nav-item-box">
+    <div class="header-nav-item hover-opacity">
+      <span>maintenance</span>
+      <br>
+      メンテナンス
+    </div>
+  </li>
+  <div class="flow-chart-section-wrap">
+    <ul class="flow-chart-contents">
+      <li>
+        <dl>
+          <dt>修理・車検・点検のご相談</dt>
+          <dd>当店では様々なメンテナンスや車検・点検などを受け付けております。<br>当店の規定や、法律に準ずる内容であればカスタムやチューニングも行なっております。<br>まずはお気軽にご相談ください。</dd>
+        </dl>
+      </li>
+      <button type="button" class="btn btn-secondary btn-right">
+        <%= link_to 'ご相談・ご予約はこちら', homes_repair_reception_path, class: "btn btn-secondary" %>
+      </button>
+    </ul>
+  </div>
+</div>
+
+<!-- ====== Accident Section ====== -->
+<div class="accident-section-wrap">
+  <li class="header-nav-item-box">
+    <div class="header-nav-item hover-opacity">
+      <span>ACCIDENT</span>
+      <br>
+      事故修理について
+    </div>
+  </li>
+  <div class="flow-chart-section-wrap">
+    <ul class="flow-chart-contents">
+      <li>
+        <dl>
+          <dt>事故修理のご依頼・注意点</dt>
+          <dd>事故修理の際は、お互いの保険会社や損害調査員による保険金の算出、過失割合の確定、修理工場の選定・見積もり・修理など多くの工程を経る必要がございます<br>まずは気軽にご相談ください。</dd>
+        </dl>
+      </li>
+      <button type="button" class="btn btn-secondary btn-right">
+        <%= link_to '事故修理のご相談はこちら', homes_accident_repair_reception_path, class: "btn btn-secondary" %>
+      </button>
+    </ul>
+  </div>
+</div>
+
+<!-- ====== Motorcycle Inventory Section ====== -->
+<div class="motorcycle-inventory-section-wrap">
+  <li class="header-nav-item-box">
+    <div class="header-nav-item hover-opacity">
+      <span>STOCK</span>
+      <br>
+      バイク店頭在庫
+    </div>
+  </li>
+  <!-- Attracted By In Store Stock Comment -->
+  <div class="flow-chart-section-wrap">
+    <ul class="flow-chart-contents">
+      <li>
+        <dl>
+          <dt>バイクをお探しの方！<br>まずはこちらでチェック！</dt>
+          <dd>当店は長年の経験を活かし、上質なバイクをお客さまへお渡し出来る様に慎重に吟味して仕入れております。<br>少しでも気になる車両がございましたら、気兼ねなく問い合わせください！<br>バイクの在庫状況はスクロールしてご覧下さい。</dd>
+        </dl>
+      </li>
+    </ul>
+  </div>
+  <!-- Webike Widget sp Displayed In max-width 560px -->
+  <iframe src="https://moto.webike.net/widget_bike_list.html?dlr=5051&wvc=3&per=3&srt=2" class="webike-wedjet-sp" width="100%" height="400" scrolling="auto"></iframe>
+  <!-- Webike Widget pc Displayed In min-width 561px -->
+  <iframe src="https://moto.webike.net/widget_bike_list.html?dlr=5051&wvc=3&per=9&srt=15" class="webike-wedjet-pc" width="100%" height="400" scrolling="auto"></iframe>
+  <!-- Attracted By BDS Comment  -->
+  <div class="flow-chart-section-wrap">
+    <ul class="flow-chart-contents">
+      <li>
+        <dl>
+          <dt>欲しいバイクが見つからなくても<br>諦めないでください！</dt>
+          <dd>当店は関東最大級の会員制バイクオークション「BDS」に登録しております。<br>「この年式が良い」「走行距離はこれくらいまで」「色は黒が良い」など<br>お客さまが望むバイクを手に入れるお手伝いをする事ができます。<br>まずは気軽に「BDS」の雰囲気を体感しに来てください！</dd>
+        </dl>
+      </li>
+    </ul>
+  </div>
+</div>

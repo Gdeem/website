@@ -1,0 +1,266 @@
+/* ====== carousel ====== */
+.carousel-wrap {
+  background-image: url(mocup_image4.jpg);
+  background-size: cover;
+  margin: 0 auto;
+  padding-top: 48px;
+}
+.carousel-bg-style {
+  padding: 40px 0;
+  background-color: rgb(0 0 0 / 0.6);
+  color: #fff;
+}
+.carousel-item-wrap {
+  margin: 0 auto;
+  width: 60%;
+}
+
+/* ====== Notice Section ====== */
+.notice-section-wrap {
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 40px;
+  /* ------ nesting ------ */
+  h3 {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+  }
+  h5 {
+    font-size: clamp(12px, 3.8vw, 18px);
+    border: outset;
+    padding: 10px;
+  }
+}
+
+/* ====== Concept Section ======*/
+.concept-section-wrap {
+  width: 80%;
+  margin: 30px auto;
+  /* ------ nesting ------ */
+  .header-nav-item {
+    font-size: clamp(8px, 6.0vw, 28px);
+    color: black;
+    font-style: italic;
+    line-height: 0;
+    border-bottom: solid 1px #e9893cfa;
+    span {
+      color: #f0ba6c;
+    }
+  }
+  .concept-text-wrap {
+    margin-top: 28px;
+    background-color: rgb(0 0 0 / 0.7);
+    color: white;
+    border-radius: 20px;
+  }
+  ul  {
+    text-align: center;
+    margin-top: 20px;
+    li {
+      font-size: clamp(8px, 3.3vw, 20px);
+      margin-bottom: 10px;
+    }
+    dl {
+      display: block !important;
+    }
+    dt {
+      width: 100% !important;
+    }
+    dd {
+      width: 100% !important;
+      margin-top: 12px !important;
+    }
+  }
+  .list-group {
+    .list-group-item {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+}
+
+/* ====== Repair Reception Section ====== */
+.maintenance-section-wrap {
+  width: 80%;
+  margin: 30px auto;
+  /* ------ nesting ------ */
+  .header-nav-item {
+    font-size: clamp(8px, 6.0vw, 28px);
+    color: black;
+    font-style: italic;
+    line-height: 0.05;
+    border-bottom: solid 1px #e9893cfa;
+    span {
+      color: #f0ba6c;
+    }
+  }
+  ul {
+    text-align: center;
+    margin-top: 20px;
+    li {
+      font-size: clamp(8px, 3.3vw, 20px);
+      margin-bottom: 10px;
+    }
+    dl {
+      display: block !important;
+    }
+    dt {
+      width: 100% !important;
+    }
+    dd {
+      width: 100% !important;
+      margin-top: 12px !important;
+    }
+  }
+}
+
+/* ====== Accident Section ====== */
+.accident-section-wrap {
+  width: 80%;
+  margin: 30px auto;
+  /* ------ nesting ------ */
+  .header-nav-item {
+    font-size: clamp(8px, 6.0vw, 28px);
+    color: black;
+    font-style: italic;
+    line-height: 0.05;
+    border-bottom: solid 1px #e9893cfa;
+    span {
+      color: #f0ba6c;
+    }
+  }
+  ul {
+    text-align: center;
+    margin-top: 20px;
+    li {
+      font-size: clamp(8px, 3.3vw, 20px);
+      margin-bottom: 10px;
+    }
+    dl {
+      display: block !important;
+    }
+    dt {
+      width: 100% !important;
+    }
+    dd {
+      width: 100% !important;
+      margin-top: 12px !important;
+    }
+  }
+}
+
+/* ====== Motorcycle Inventory Section ====== */
+.motorcycle-inventory-section-wrap {
+  width: 80%;
+  margin: 30px auto;
+  /* ------ nesting ------ */
+  ul li {
+    font-size: clamp(8px, 3.3vw, 20px);
+    margin-bottom: 10px;
+  }
+  .header-nav-item {
+    font-size: clamp(8px, 6.0vw, 28px);
+    color: black;
+    font-style: italic;
+    line-height: 0;
+    border-bottom: solid 1px #e9893cfa;
+    span {
+      color: #f0ba6c;
+    }
+  }
+  .flow-chart-section-wrap {
+    ul {
+      padding: initial;
+      margin-top: 20px;
+      dl {
+        display: block;
+      }
+      dt {
+        width: 100%;
+        text-align: center;
+      }
+      dd {
+        width: 100%;
+        margin-top: 12px;
+      }
+    }
+  }
+}
+
+/* ====== Responsive Design ====== */
+@media screen and (max-width: 560px) {
+  /* ------ Carousel Section ------ */
+  .carousel-images {
+    height: 150px;
+  }
+  /* ------ Access Section ------ */
+  .horizontal-card.pc {
+    display: none;
+  }
+  /* ------ Webike Widget ------ */
+  .webike-wedjet-pc {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 561px) {
+  /* ------ Carousel ------ */
+  .carousel-item-wrap {
+    width: 60%;
+  }
+  .carousel-images {
+  height: 250px;
+  }
+  /* ------ Access Section ------ */
+  .horizontal-card.sp {
+    display: none;
+  }
+  .horizontal-card.pc {
+    .card {
+      max-width: initial !important;
+    }
+    .card-body {
+      p {
+        font-size: clamp(8px, 2.8vw, 18px) !important;
+      }
+      li {
+        font-size: clamp(8px, 2.8vw, 18px) !important;
+      }
+    }
+    .col-md-4 {
+      width: 15% !important;
+    }
+    .col-md-8 {
+      width: initial;
+    }
+    .row {
+      justify-content: space-evenly;
+      .btn {
+        margin: auto 0 !important;
+        width: 20% !important;
+        height: 20% !important;
+      }
+    }
+  }
+  /* ------ Webike Widget ------ */
+  .webike-wedjet-sp {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  /* ------ Carousel Section ------ */
+  .carousel-item-wrap {
+    width: 60%;
+  }
+  .carousel-images {
+    height: 350px;
+  }
+}
+
+@media screen and (min-width: 1380px) {
+  .carousel-item-wrap {
+    width: 50%;
+  }
+}

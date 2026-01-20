@@ -1,0 +1,38 @@
+.accident-page-wrap {
+  width: 80%;
+  margin: 0 auto;
+  padding-top: 60px;
+  /* ------ nesting ------ */
+  .header-nav-item {
+    font-size: clamp(8px, 6.0vw, 28px);
+    color: black;
+    font-style: italic;
+    line-height: 0;
+    border-bottom: solid 1px #e9893cfa;
+    span {
+      color: #f0ba6c;
+    }
+  }
+  .flow-chart-contents {
+    li {
+      border: solid 3px gray;
+    }
+  }
+  ul  {
+    text-align: center;
+    padding: 20px;
+    li {
+      font-size: clamp(8px, 3.3vw, 20px);
+      margin-bottom: 10px;
+    }
+  }
+  dd {
+    text-align: initial;
+  }
+  .list-group {
+    .list-group-item {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+}
