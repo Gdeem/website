@@ -198,6 +198,12 @@
   .horizontal-card.pc {
     display: none;
   }
+  /* ------ repair reception section ------ */
+  .flow-chart-contents {
+    .btn {
+      margin: auto !important;
+    }
+  }
   /* ------ Webike Widget ------ */
   .webike-wedjet-pc {
     display: none;
