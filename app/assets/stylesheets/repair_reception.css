@@ -76,3 +76,10 @@
 .caution-text p {
   font-size: clamp(8px, 3.3vw, 20px);
 }
+
+/* ====== Responsive Design ====== */
+@media screen and (max-width: 560px) {
+  .store-name span {
+    display: inherit;
+  }
+}
