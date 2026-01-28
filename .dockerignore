@@ -49,3 +49,6 @@
 # Ignore Docker-related files
 /.dockerignore
 /Dockerfile*
+
+# デプロイ用のファイル作成を収納するディレクトリ
+/static

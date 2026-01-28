@@ -34,3 +34,6 @@
 /config/master.key
 
 .kamal/registry_password.key
+
+# デプロイ用のファイル作成を収納するディレクトリ
+/static
