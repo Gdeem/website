@@ -15,24 +15,6 @@
   width: 60%;
 }
 
-/* ====== Notice Section ====== */
-.notice-section-wrap {
-  width: 80%;
-  margin: 0 auto;
-  margin-top: 40px;
-  /* ------ nesting ------ */
-  h3 {
-  text-align: center;
-  color: red;
-  font-weight: bold;
-  }
-  h5 {
-    font-size: clamp(12px, 3.8vw, 18px);
-    border: outset;
-    padding: 10px;
-  }
-}
-
 /* ====== Concept Section ======*/
 .concept-section-wrap {
   width: 80%;
@@ -185,6 +167,9 @@
         margin-top: 12px;
       }
     }
+  }
+  .webike-wedjet-sp {
+    margin-top: 11px;
   }
 }
 
