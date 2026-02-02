@@ -22,9 +22,16 @@
           </li>
           <li class="header-nav-item-box">
             <%= link_to homes_about_path, id:"new-article-btn", class: "header-nav-item hover-opacity" do %>
-              店舗詳細
+              当店について
               <br>
-              <span>アクセス</span>
+              <span>店舗詳細</span>
+            <% end %>
+          </li>    
+          <li class="header-nav-item-box">
+            <%= link_to homes_access_path, id:"new-article-btn", class: "header-nav-item hover-opacity" do %>
+              アクセス
+              <br>
+              <span>来店方法</span>
             <% end %>
           </li>          
           <li class="header-nav-item-box">
@@ -50,7 +57,7 @@
         <% end %>
       </li>
       <li class="header-nav-item-box">
-        <%= link_to homes_about_path, class: "header-nav-item hover-opacity" do %>
+        <%= link_to homes_access_path, class: "header-nav-item hover-opacity" do %>
           <span>アクセス</span>
           <br>
           店舗詳細

@@ -22,41 +22,16 @@
     </div>
     <!-- link to AccessPage Button -->
     <button type="button" class="btn btn-secondary">
-      <%= link_to '詳しくはこちら', homes_about_path %>
+      <%= link_to '詳しくはこちら', homes_access_path %>
     </button>
   </div>
 </div>
 <!-- Displayed In max-width 560px ここまで -->
 
-<div class="concept-section-wrap">
-  <!-- Concept -->
-  <li class="header-nav-item-box">
-    <div class="header-nav-item hover-opacity">当店について</div>
-  </li>
-  <div class="flow-chart-section-wrap">
-    <ul class="flow-chart-contents">
-      <li>
-        <dl>
-          <dt>大切なバイクを長く乗っていただくために</dt>
-          <dd>当店ではお客さまの立場に立ち、お客さまの車両にとって何が必要なのかを丁寧に見させていただきます。そうしてわかった事をお客様に理解していただけるようじっくりと説明させていただきます。普段のメンテナンスから車検・カスタムなどなんでもお気軽にご相談ください！</dd>
-        </dl>
-      </li>
-      <li>
-        <dl>
-          <dt>国家資格保有の工場長がいます！</dt>
-          <dd>50ccスクーターから、大型バイクまで様々な案件を経験してきた工場長。メンテナンスや車検対応はもちろんのこと、豊富なパーツの知識を持っています!「バイクのメンテナンスってどうすればいいんだろう？」「こういうパーツを付けてみたい!」など、バイクに関することであれば何でも気軽に相談してください！</dd>
-        </dl>
-      </li>
-      <li>
-        <dl>
-          <dt>カスタム大歓迎！</dt>
-          <dd>使い勝手を良くしたい！外観をかっこよくしたい！もっとキビキビ走る様にしたい！などお客さまのバイクをより良くするためのお手伝いをさせていただきます！少しでも気になる事があれば気軽にご相談ください！<br>注意)保安基準をクリアしていない、安全性を損なう危険性があるなど当店の規定に沿えない作業はお断りさせていただく事がございます。ご了承ください。</dd>
-        </dl>
-      </li>
-    </ul>
-  </div>
-</div>
-
+<!-- about section link -->
+<%= link_to homes_about_path do %>
+  <div class="about-as-image"><p>当店について</p></div>
+<% end %>
 <!-- ====== maintenance Section ====== -->
 <div class="maintenance-section-wrap">
   <li class="header-nav-item-box">

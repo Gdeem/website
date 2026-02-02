@@ -221,7 +221,10 @@ a,a:hover,a:visited {
     }
   }
 }
-/* ====== footer ====== */
+
+/*=====================
+        footer
+======================*/
 .footer-bgc {
   background-color: #525252;
 }
@@ -232,6 +235,7 @@ a,a:hover,a:visited {
 }
 .footer-left {
   text-align: center;
+  margin: auto;
 }
 .footer-right {
   margin-right: 20px;

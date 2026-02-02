@@ -16,49 +16,20 @@
 }
 
 /* ====== Concept Section ======*/
-.concept-section-wrap {
+.about-as-image {
+  background-image: url(about-as-image.jpg);
+  background-size: cover;
+  border-radius: 8px;
   width: 80%;
   margin: 30px auto;
-  /* ------ nesting ------ */
-  .header-nav-item {
-    font-size: clamp(8px, 6.0vw, 28px);
-    color: black;
-    font-style: italic;
-    line-height: 0;
-    border-bottom: solid 1px #e9893cfa;
-    span {
-      color: #f0ba6c;
-    }
-  }
-  .concept-text-wrap {
-    margin-top: 28px;
-    background-color: rgb(0 0 0 / 0.7);
+  p {
     color: white;
-    border-radius: 20px;
-  }
-  ul  {
+    padding: 20px;
     text-align: center;
-    margin-top: 20px;
-    li {
-      font-size: clamp(8px, 3.3vw, 20px);
-      margin-bottom: 10px;
-    }
-    dl {
-      display: block !important;
-    }
-    dt {
-      width: 100% !important;
-    }
-    dd {
-      width: 100% !important;
-      margin-top: 12px !important;
-    }
-  }
-  .list-group {
-    .list-group-item {
-      display: flex;
-      justify-content: space-between;
-    }
+    background-color: rgb(0 0 0 / 0.4);
+    font-weight: bold;
+    font-size: clamp(8px, 6.0vw, 28px);
+    border-radius: 8px;
   }
 }
 
