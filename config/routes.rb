@@ -16,4 +16,5 @@ Rails.application.routes.draw do
   get "homes/repair_reception"
   get "homes/accident_repair_reception"
   get "homes/privacy_policy"
+  get "homes/inspection"
 end

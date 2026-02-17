@@ -28,6 +28,7 @@ namespace :static do
       "accident_repair_reception.html" => "homes/accident_repair_reception",
       "privacy_policy.html" => "homes/privacy_policy",
       "repair_reception.html" => "homes/repair_reception",
+      "inspection.html" => "homes/inspection"
     }
 
     # 変数pagesの配列データを処理する。(file=キー、template=ルートパス)

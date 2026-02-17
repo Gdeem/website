@@ -1,0 +1,46 @@
+.inspection-as-image {
+  background-image: url(tool-image.jpg);
+  background-size: cover;
+  border-radius: 8px;
+  width: 80%;
+  margin: 30px auto;
+  p {
+    color: white;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(0 0 0 / 0.6);
+    font-weight: bold;
+    font-size: clamp(8px, 6.0vw, 28px);
+    border-radius: 8px;
+  }
+}
+.inspection-costs-table {
+  width: 100%;
+  text-align: center;
+  td,th {
+    width: 30%;
+    border: 2px solid #f79314;
+    font-size: clamp(1vw, 2vw, 20px);
+  }
+}
+.costs-table-header {
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  background-color: #f79314;
+  padding: 6px;
+  margin-bottom: initial;
+}
+
+/* ====== Responsive Design ====== */
+@media screen and (max-width: 660px) {
+  .flex-link-image-pc {
+    display: none !important;
+  }
+}
+
+@media screen and (min-width: 660px) {
+  .flex-link-image-sp {
+    display: none;
+  }
+}

@@ -27,11 +27,26 @@
   </div>
 </div>
 <!-- Displayed In max-width 560px ここまで -->
-
-<!-- about section link -->
-<%= link_to homes_about_path do %>
-  <div class="about-as-image"><p>当店について</p></div>
-<% end %>
+<div class="flex-link-image-sp">
+  <!-- about section link -->
+  <%= link_to homes_about_path do %>
+    <div class="about-as-image"><p>当店について</p></div>
+  <% end %>
+  <!-- inspection section link -->
+  <%= link_to homes_inspection_path do %>
+    <div class="inspection-as-image"><p>１２ヶ月点検</p></div>
+  <% end %>
+</div>
+<div class="flex-link-image-pc" style="display: flex; justify-content: center;">
+  <!-- about section link -->
+  <%= link_to homes_about_path, { style: 'width: 40%;'} do %>
+    <div class="about-as-image"><p>当店について</p></div>
+  <% end %>
+  <!-- inspection section link -->
+  <%= link_to homes_inspection_path, { style: 'width: 40%;'} do %>
+    <div class="inspection-as-image"><p>１２ヶ月点検</p></div>
+  <% end %>
+</div>
 <!-- ====== maintenance Section ====== -->
 <div class="maintenance-section-wrap">
   <li class="header-nav-item-box">
