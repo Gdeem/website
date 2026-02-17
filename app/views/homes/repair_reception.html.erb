@@ -24,31 +24,39 @@
     <div class="header-nav-item hover-opacity">車検について</div>
   </li>
   <div class="concept-text-wrap">
-    <ul>
+    <ul style="margin-bottom: initial;">
       <li>当店ではまず車検に通る状態なのかを確認するために、現車確認をさせていただきます。</li>
-      <li>「前回の車検はこの状態で通ったから大丈夫」</li>
-      <li>とおっしゃるお客様もいらっしゃいますが、実際に確認してみると車検に通らない状態であることがよくあります。</li>
       <li>もし車検場に車両を持ち込んだ際に、車検に受からなかった場合、追加費用が発生することがあります。</li>
       <li>そうしたトラブルを防ぐためにも事前に現車確認のお願いをしております。</li>
       <li>まずは気軽に問い合わせくださいませ。</li>
+      <li style="padding-top: 20px; color: gold;">お得に車検を済ませたい方！<br>Webikeピットイン車検で受付！<br>最大14000円分のポイントをゲット！</li>
+      <div style="text-align: center; padding-bottom: 20px;">
+        <%= link_to 'https://moto.webike.net/shop-navi/shop/5051/shaken/' do %>
+          <%= image_tag 'Webike_logo.png', style: "border-radius: 20px;" %>
+        <% end %>
+      </div>
     </ul>
   </div>
   <!-- 点検について -->
-  <li class="header-nav-item-box">
+  <li class="header-nav-item-box" style="margin-top: 20px;">
     <div class="header-nav-item hover-opacity">点検について</div>
   </li>
   <div class="concept-text-wrap">
-    <ul>
+    <ul style="margin-bottom: initial;">
       <li>簡易点検・６ヶ月点検・１２ヶ月点検など各種点検を受け付けております。</li>
-      <li>「点検」と一言に表せられても必要な点検は人それぞれです。</li>
-      <li>当店ではお客様のバイクにとってベストな点検方法をご提案できるように尽力しております。</li>
       <li>「バイクの事はわからないけど、長く使っているから安心して乗れるようにしたい」</li>
       <li>「結構、走行距離が伸びてきたからリフレッシュしてあげたい」</li>
       <li>まずは気軽にご相談くださいませ。</li>
     </ul>
+    <!-- inspection section link -->
+    <div style="text-align: center; padding-bottom: 20px;">
+      <%= link_to homes_inspection_path do %>
+        <div class="btn btn-primary" role="button" style="background-color: rgba(13, 110, 253, 0.25);">点検の詳細について</div>
+      <% end %>
+    </div>
   </div>
   <!-- Flow Chart -->
-  <li class="header-nav-item-box">
+  <li class="header-nav-item-box" style="margin-top: 20px;">
     <div class="header-nav-item hover-opacity">ご利用の流れ</div>
   </li>
   <div class="flow-chart-section-wrap">
