@@ -44,3 +44,15 @@
     }
   }
 }
+
+.about-section-wrap {
+  .list-group-item {
+    justify-content: space-evenly;
+  }
+  .list-group-item li:first-child {
+    width: 30%;
+  }
+  .list-group-item li:last-child {
+    width: 40%;
+  }
+}

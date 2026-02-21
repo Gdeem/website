@@ -36,6 +36,7 @@
     }
   }
   .caution {
+    margin-top: 30px;
     /* ------ nesting ------ */
     .header-nav-item {
       font-size: clamp(8px, 5vw, 28px);
@@ -48,6 +49,7 @@
     }
   }
   .visit-by-public-transport {
+    margin-bottom: 40px;
     /* ------ nesting ------ */
     .header-nav-item {
       font-size: clamp(8px, 5vw, 28px);
@@ -55,6 +57,12 @@
     .visit-by-public-transport-text-wrap {
       margin-top: 12px;
       p {
+        text-align: center;
+        font-size: clamp(5px, 4vw, 23px);
+        font-weight: bold;
+        color: #e9893cfa;
+      }
+      li {
       font-size: clamp(5px, 3.3vw, 18px);
       }
     }
