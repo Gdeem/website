@@ -186,6 +186,7 @@ a,a:hover,a:visited {
   height : 60px;
   font-size : 16px;
 }
+
 /* ====== Responsive Design ====== */
 @media screen and (max-width: 560px) {
   /* ------ Access Section ------ */
@@ -219,6 +220,9 @@ a,a:hover,a:visited {
       padding: initial;
       line-height: 0.7;
     }
+  }
+  .flow-chart-contents {
+    width: 100%;
   }
 }
 

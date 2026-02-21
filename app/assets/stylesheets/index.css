@@ -49,16 +49,16 @@
     }
   }
   ul {
-    text-align: center;
     margin-top: 20px;
     li {
-      font-size: clamp(8px, 3.3vw, 20px);
+      font-size: clamp(12px, 2.0vw, 20px);
       margin-bottom: 10px;
     }
     dl {
       display: block !important;
     }
     dt {
+      text-align: center;
       width: 100% !important;
     }
     dd {
@@ -84,16 +84,16 @@
     }
   }
   ul {
-    text-align: center;
     margin-top: 20px;
     li {
-      font-size: clamp(8px, 3.3vw, 20px);
+      font-size: clamp(12px, 2.0vw, 20px);
       margin-bottom: 10px;
     }
     dl {
       display: block !important;
     }
     dt {
+      text-align: center;
       width: 100% !important;
     }
     dd {
@@ -109,7 +109,7 @@
   margin: 30px auto;
   /* ------ nesting ------ */
   ul li {
-    font-size: clamp(8px, 3.3vw, 20px);
+    font-size: clamp(12px, 2.0vw, 20px);
     margin-bottom: 10px;
   }
   .header-nav-item {
@@ -208,6 +208,12 @@
   /* ------ Webike Widget ------ */
   .webike-wedjet-sp {
     display: none;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .flow-chart-contents dd {
+    text-align: center;
   }
 }
 
