@@ -25,6 +25,7 @@ namespace :static do
       # index.html(キー)にindex(値=ルートパス)を入れる。
       "index.html" => "homes/index",
       "about.html" => "homes/about",
+      "access.html" => "homes/access",
       "accident_repair_reception.html" => "homes/accident_repair_reception",
       "privacy_policy.html" => "homes/privacy_policy",
       "repair_reception.html" => "homes/repair_reception",
