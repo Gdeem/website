@@ -7,13 +7,13 @@
     </div>
     <div class="carousel-inner carousel-item-wrap">
       <div class="carousel-item active" data-bs-interval="3000">
-        <%= link_to image_tag('top-image1.jpg', class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"..."), 'https://www.yamaha-motor.co.jp/mc/' %>
+        <%= link_to picture_tag("new-bike-registration.webp", "new-bike-registration.jpg", :image => { class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"inspection-as-image" }), 'https://www.yamaha-motor.co.jp/mc/' %>
       </div>
       <div class="carousel-item" data-bs-interval="3000">
-        <%= link_to image_tag('webike-oiwai-point.png', class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"..."), 'https://www.webike.net/helpdesk/moto/celebration-point/' %>
+        <%= link_to picture_tag("webike-oiwai-point.webp", "webike-oiwai-point.png", :image => { class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"inspection-as-image" }), 'https://www.webike.net/helpdesk/moto/celebration-point/' %>
       </div>
       <div class="carousel-item" data-bs-interval="3000">
-        <%= link_to image_tag('webike-syaken-point.png', class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"..."), 'https://www.webike.net/special/pit-in/shaken/' %>
+        <%= link_to picture_tag("webike-syaken-point.webp", "webike-syaken-point.png", :image => { class: "carousel-images d-block w-100", style: "border-radius: 20px;", alt:"inspection-as-image" }), 'https://www.webike.net/special/pit-in/shaken/' %>
       </div>
     </div>
     <button class="carousel-control-prev d-none" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
@@ -32,7 +32,7 @@
       <div class="row g-0">
         <!-- StoreImage -->
         <div class="col-md-4">
-          <%= image_tag 'mocup_image4.jpg', class: "d-block w-100", alt:"..." %>
+          <%= picture_tag("store-front.webp", "store-front.jpg", :image => { class: "d-block w-100", alt:"store-front-image" }) %>
         </div>
         <!-- StoreIntroduction -->
         <div class="col-md-8">

@@ -1,5 +1,8 @@
 .inspection-as-image {
-  background-image: url(tool-image.jpg);
+  background-image: image-set(
+    url(inspection-as-image.webp) type("image/webp"),
+    url(inspection-as-image.jpg) type("image/jpg")
+  );
   background-size: cover;
   border-radius: 8px;
   width: 80%;

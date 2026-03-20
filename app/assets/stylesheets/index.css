@@ -1,6 +1,9 @@
 /* ====== carousel ====== */
 .carousel-wrap {
-  background-image: url(mocup_image4.jpg);
+  background-image: image-set(
+    url("store-front.webp") type("image/webp"),
+    url(store-front.jpg) type("image/jpg")
+  );
   background-size: cover;
   margin: 0 auto;
   padding-top: 48px;
@@ -17,7 +20,10 @@
 
 /* ====== Concept Section ======*/
 .about-as-image {
-  background-image: url(about-as-image.jpg);
+  background-image: image-set(
+    url(about-as-image.webp) type("image/webp"),
+    url(about-as-image.jpg) type("image/jpg")
+  );
   background-size: cover;
   border-radius: 8px;
   width: 80%;

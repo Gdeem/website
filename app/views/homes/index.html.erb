@@ -9,7 +9,7 @@
     <div class="row g-0">
       <!-- StoreImage -->
       <div class="col-md-4">
-        <%= image_tag 'mocup_image4.jpg', class: "d-block w-100", alt:"..." %>
+        <%= picture_tag("store-front.webp", "store-front.jpg", :image => { class: "d-block w-100", alt:"store-front-image" }) %>
       </div>
       <!-- StoreIntroduction -->
       <div class="col-md-8">
@@ -104,9 +104,7 @@
             <div class="webike-wedjet-sp">
               <a href="https://moto.webike.net/shop/5051/" title="新車中古バイクをウェビック バイク選びで販売中"><img src="https://img.webike-cdn.net/moto_img/banner/banner_img/bike_erabi_300_125_s01a.jpg" height="125" alt="新車中古バイクをウェビック バイク選びで販売中" style="width: 80%; display: block; margin: auto; border: solid gray 4px;" /></a>
               <p style="color: red; font-weight: bold;"><br>「Webike バイク選び」から車両のお見積もり・ご成約いただいたお客さまに1ポイント=1円でご利用いただけるWebikeポイントをプレゼント!!!</p>
-              <%= link_to 'https://www.webike.net/helpdesk/moto/celebration-point' do %>
-                <%= image_tag 'webike-oiwaipoint.png', style: "width: 80%; display: block; margin: auto; border: solid gray 4px;" %>
-              <% end %>
+              <%= link_to picture_tag("webike-oiwaipoint-banner.webp", "webike-oiwaipoint-banner.png", :image => { style: "width: 80%; display: block; margin: auto; border: solid gray 4px;", alt:"webike-oiwaipoint-banner" }), 'https://www.webike.net/helpdesk/moto/celebration-point' %>
             </div>
           <dd>当店は長年の経験を活かし、上質なバイクをお客さまへお渡し出来る様に慎重に吟味して仕入れております。<br>少しでも気になる車両がございましたら、気兼ねなく問い合わせください！</dd>
         </dl>
