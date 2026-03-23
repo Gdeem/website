@@ -18,6 +18,8 @@ gem "stimulus-rails"
 gem "jbuilder"
 # Search Engine Optimization (SEO) plugin for Ruby on Rails applications.
 gem "meta-tags"
+# siteマップ作成用Gem。Google Search Consoleで使用するファイルを作成する。
+gem "sitemap_generator"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
