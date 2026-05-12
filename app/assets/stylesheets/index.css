@@ -18,6 +18,21 @@
   width: 60%;
 }
 
+/* ====== Notice Section ======*/
+.notice-section-wrap {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  background-color: #8080804f;
+  padding: 12px;
+}
+.notice-title {
+  color: red;
+  font-weight: bold;
+}
+.notice-word {
+  font-size: clamp(12px, 2.0vw, 20px);
+}
 /* ====== Concept Section ======*/
 .about-as-image {
   background-image: image-set(
