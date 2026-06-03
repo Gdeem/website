@@ -86,6 +86,10 @@ a,a:hover,a:visited {
 }
 .hamburger-menu {
   display : flex;
+  .header-nav-item-box {
+    width: 53%;
+    margin: auto;
+  }
 }
 .header-nav-hamburger {
   cursor: pointer;
@@ -170,9 +174,6 @@ a,a:hover,a:visited {
   letter-spacing : 2px;
 }
 .header-nav-list li + li {
-  margin-left : 0;
-}
-.header-nav-list li + li:last-child {
   margin-left : 0;
 }
 .header-btn-outline {

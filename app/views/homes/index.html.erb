@@ -19,7 +19,7 @@
   <% end %>
   <!-- inspection section link -->
   <%= link_to homes_inspection_path do %>
-    <div class="inspection-as-image"><p>１２ヶ月点検</p></div>
+    <div class="inspection-as-image"><p>点検について</p></div>
   <% end %>
 </div>
 <div class="flex-link-image-pc" style="display: flex; justify-content: center;">
@@ -29,7 +29,7 @@
   <% end %>
   <!-- inspection section link -->
   <%= link_to homes_inspection_path, { style: 'width: 40%;'} do %>
-    <div class="inspection-as-image"><p>１２ヶ月点検</p></div>
+    <div class="inspection-as-image"><p>点検について</p></div>
   <% end %>
 </div>
 <!-- ====== maintenance Section ====== -->
@@ -45,8 +45,8 @@
           <dd>当店では様々なメンテナンスや車検・点検などを受け付けております。<br>当店の規定や法律に準ずる内容であればカスタムやチューニングも行なっております。<br>まずはお気軽にご相談ください。</dd>
         </dl>
       </li>
-      <button type="button" class="btn btn-secondary btn-right">
-        <%= link_to 'ご相談・ご予約はこちら', homes_repair_reception_path, class: "btn btn-secondary" %>
+      <button type="button" class="btn btn-secondary btn-right" style="background-color: #dc7135;">
+        <%= link_to 'ご相談・ご予約はこちら', homes_repair_reception_path %>
       </button>
     </ul>
   </div>
@@ -92,7 +92,7 @@
             <!-- Webike link-banner sp Displayed In max-width 560px -->
             <div class="webike-wedjet-sp">
               <iframe src="https://moto.webike.net/widget_bike_list.html?dlr=5051&wvc=1&per=3&srt=15" width="100%" height="400" scrolling="auto" style="margin-bottom: 12px;"></iframe>
-              <button type="button" class="btn btn-secondary btn-right">
+              <button type="button" class="btn btn-secondary btn-right" style="background-color: #dc7135;">
                 <%= link_to "店頭在庫を一覧でチェック！", "https://moto.webike.net/shop/5051/" %>
               </button>
             </div>
