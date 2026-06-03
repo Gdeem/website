@@ -101,31 +101,31 @@
     <div class="header-nav-item hover-opacity">バイク店頭在庫</div>
   </li>
   <!-- 2xpoint time oiwaipoint-banner -->
-  <%= link_to picture_tag("Webike-2xpoint-bunner.webp", "Webike-2xpoint-bunner.png", :image => { style: "width: 100%; display: block; margin-top: 20px; border: solid gray 4px;", alt:"webike-2xpoint-banner" }), 'https://www.webike.net/helpdesk/moto/about_moto/?srsltid=AfmBOopZyOESM6-lPjIS9whTOlj5gMa4J7UxLDmCD2SxkJXQ-c_IFVgm' %>
+  <!-- <%= link_to picture_tag("Webike-2xpoint-bunner.webp", "Webike-2xpoint-bunner.png", :image => { style: "width: 100%; display: block; margin-top: 20px; border: solid gray 4px;", alt:"webike-2xpoint-banner" }), 'https://www.webike.net/helpdesk/moto/about_moto/?srsltid=AfmBOopZyOESM6-lPjIS9whTOlj5gMa4J7UxLDmCD2SxkJXQ-c_IFVgm' %> -->
+  <!-- Normal time oiwaipoint-banner -->
+  <%= link_to picture_tag("webike-oiwaipoint-banner.webp", "webike-oiwaipoint-banner.png", :image => { style: "width: 100%; display: block; margin-top: 20px; border: solid gray 2px; border-radius: 10px;", alt:"webike-oiwaipoint-banner" }), 'https://www.webike.net/helpdesk/moto/celebration-point' %>
   <!-- Attracted By In Store Stock Comment -->
   <div class="flow-chart-section-wrap">
     <ul class="flow-chart-contents">
       <li>
         <dl>
           <dt>バイクをお探しの方！<br>↓まずはこちらでチェック！↓</dt>
+          <p style="color: red; font-weight: bold; text-align: center;"><br>車両在庫状況は下へスクロールしてご覧ください。</p>
             <!-- Webike link-banner sp Displayed In max-width 560px -->
             <div class="webike-wedjet-sp">
-              <a href="https://moto.webike.net/shop/5051/" title="新車中古バイクをウェビック バイク選びで販売中"><img src="https://img.webike-cdn.net/moto_img/banner/banner_img/bike_erabi_300_125_s01a.jpg" height="125" alt="新車中古バイクをウェビック バイク選びで販売中" style="width: 80%; display: block; margin: auto; border: solid gray 4px;" /></a>
-              <p style="color: red; font-weight: bold;"><br>「Webike バイク選び」から車両のお見積もり・ご成約いただいたお客さまに1ポイント=1円でご利用いただけるWebikeポイントをプレゼント!!!</p>
-              <!-- Normal time oiwaipoint-banner -->
-              <!-- 
-              <%= link_to picture_tag("webike-oiwaipoint-banner.webp", "webike-oiwaipoint-banner.png", :image => { style: "width: 80%; display: block; margin: auto; border: solid gray 4px;", alt:"webike-oiwaipoint-banner" }), 'https://www.webike.net/helpdesk/moto/celebration-point' %>
-              -->
+              <iframe src="https://moto.webike.net/widget_bike_list.html?dlr=5051&wvc=1&per=3&srt=15" width="100%" height="400" scrolling="auto" style="margin-bottom: 12px;"></iframe>
+              <button type="button" class="btn btn-secondary btn-right">
+                <%= link_to "店頭在庫を一覧でチェック！", "https://moto.webike.net/shop/5051/" %>
+              </button>
+            </div>
+            <!-- Webike Widget pc Displayed In min-width 561px -->
+            <div class="webike-wedjet-pc">
+              <iframe src="https://moto.webike.net/widget_bike_list.html?dlr=5051&wvc=3&per=9&srt=15" width="100%" height="400" scrolling="auto"></iframe>
             </div>
           <dd>当店は長年の経験を活かし、上質なバイクをお客さまへお渡し出来る様に慎重に吟味して仕入れております。<br>少しでも気になる車両がございましたら、気兼ねなく問い合わせください！<br>新車の御注文も受け付けております。是非ご相談ください！</dd>
         </dl>
       </li>
     </ul>
-  </div>
-  <!-- Webike Widget pc Displayed In min-width 561px -->
-  <div class="webike-wedjet-pc">
-    <p style="color: red; font-weight: bold; text-align: center;">車両在庫状況は下へスクロールしてご覧ください。</p>
-    <iframe src="https://moto.webike.net/widget_bike_list.html?dlr=5051&wvc=3&per=9&srt=15" width="100%" height="400" scrolling="auto"></iframe>
   </div>
   <!-- Attracted By BDS Comment  -->
   <div class="flow-chart-section-wrap">
