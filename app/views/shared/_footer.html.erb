@@ -1,21 +1,34 @@
 <footer>
   <div class="footer-bgc">
     <div class="content-width" style="padding: initial;">
-      <div class="footer-style contents-tidy">
-        <div class="footer-left">
-          <div class="footer-logo">
-            <%= picture_tag("shop-logo.webp", "shop-logo.png", :image => { style: "width: 80%;", alt:"shop-logo" }) %>
+      <div class="footer-style">
+        <div class="site-map contents-tidy" style="justify-content: space-around;">
+          <div class="footer-left">
+            <%= link_to 'トップページへ戻る', '/', data: { turbo: false } %>
+            <%= link_to '予約について詳しく確認する', homes_repair_reception_path %>
+            <%= link_to '点検について詳しく確認する', homes_inspection_path %>
+            <%= link_to '店頭在庫を確認する', "https://moto.webike.net/shop/5051/" %>
+            <%= link_to 'Webike納車お祝いポイントとは', "https://www.webike.net/helpdesk/moto/celebration-point/" %>
+          </div>
+          <div class="footer-center">
+            <%= link_to 'Goobikeから修理の予約をする', "https://www.goobike.com/php/goobike_after/estimate/cart.php?client_id=8510089&baitai_name=pc" %>
+            <%= link_to 'Goobikeから点検の予約をする', "https://www.goobike.com/php/goobike_after/estimate/cart.php?client_id=8510089&baitai_name=pc" %>
+            <%= link_to 'Webikeから修理の予約をする', "https://www.webike.net/wbs/login.html?nextpage=https%3A%2F%2Fmoto.webike.net%2Fshop-navi%2Fuser%2Fbooking%2F269" %>
+            <%= link_to 'Webikeから点検の予約をする', "https://www.webike.net/wbs/login.html?nextpage=https%3A%2F%2Fmoto.webike.net%2Fshop-navi%2Fuser%2Fbooking%2F269" %>
+          </div>
+          <div class="footer-right">
+            <%= link_to '当店について', homes_about_path %>
+            <%= link_to 'アクセス方法', homes_access_path %>
+            <%= link_to 'プライバシーポリシー', homes_privacy_policy_path %>
           </div>
         </div>
-        <div class="footer-right">
-          <%= link_to 'トップページ', '/', data: { turbo: false } %>
-          <%= link_to '店舗詳細', homes_about_path %>
-          <%= link_to 'アクセス', homes_access_path %>
-          <%= link_to 'ご予約はこちら', homes_repair_reception_path %>
-          <%= link_to 'プライバシーポリシー', homes_privacy_policy_path %>
-        </div>
       </div>
-      <p class="copy-light-text">© 2025 BOGGY MOTOR CYCLES inc.</p>
+      <div class="footer-address">
+        <p>バイク屋 BOGGY</p>
+        <p>神奈川県川崎市多摩区生田8-17-10</p>
+        <p>TEL:044-931-2102 営業時間 11:00~19:00</p>
+      </div>
+      <p class="copy-light-text">© 2026 BOGGY MOTOR CYCLES inc.</p>
     </div>
   </div>
 </footer>

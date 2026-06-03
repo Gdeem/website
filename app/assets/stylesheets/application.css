@@ -237,25 +237,35 @@ a,a:hover,a:visited {
   padding-top: 20px;
   padding-bottom: 18px;
 }
-.footer-left {
-  text-align: center;
-  margin: auto;
-}
 .footer-right {
   margin-right: 20px;
-  font-size: clamp(12px, 4.0vw, 20px);
-  white-space: nowrap;
 }
-.footer-right a {
+.site-map a {
   display: block;
   color: inherit;
+  font-size: clamp(8px, 2.0vw, 20px);
+  white-space: nowrap;
+}
+.footer-left > a + a {
+  margin-top: 10px;
+}
+.footer-center > a + a {
+  margin-top: 10px;
 }
 .footer-right > a + a {
   margin-top: 10px;
 }
 .footer-logo {
+  width: 30%;
   text-align: center;
   margin-bottom: 12px;
+}
+.footer-address p {
+  color: white;
+  font-size: clamp(8px, 2.0vw, 20px);
+  white-space: nowrap;
+  text-align: center;
+  margin-bottom: 0px;
 }
 .copy-light-text {
   font-size: clamp(8px, 3.4vw, 28px);
