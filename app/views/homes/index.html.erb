@@ -3,32 +3,10 @@
 <%= render 'shared/carousel' %>
 
 <!-- ====== Access Section ====== -->
-<!-- Displayed In max-width 560px ここから -->
-<div class="horizontal-card sp">
-  <div class="card mb-3">
-    <div class="row g-0">
-      <!-- StoreImage -->
-      <div class="col-md-4">
-        <%= picture_tag("store-front.webp", "store-front.jpg", :image => { class: "d-block w-100", alt:"store-front-image" }) %>
-      </div>
-      <!-- StoreIntroduction -->
-      <div class="col-md-8">
-        <div class="card-body">
-          <h3 class="card-title">BOGGY <br>MOTOR CYCLES</h3>
-          <li>神奈川県川崎市多摩区</li>
-          <li>生田8-17-10</li>
-          <p class="card-text">TEL:044-931-2102</p>
-          <p class="card-text">営業時間 11:00~19:00</p>
-        </div>
-      </div>
-    </div>
-    <!-- link to AccessPage Button -->
-    <button type="button" class="btn btn-secondary">
-      <%= link_to '詳しくはこちら', homes_access_path %>
-    </button>
-  </div>
-</div>
-<!-- Displayed In max-width 560px ここまで -->
+<%= render 'shared/access-section-bunner-pc' %>
+<%= render 'shared/access-section-bunner-sp' %>
+
+<!-- ====== Notice Section ====== -->
 <div class="notice-section-wrap">
   <h3 class="notice-title">重要なお知らせ</h3>
   <p class="notice-word">平素は格別のご高配を賜り、厚く御礼申し上げます。<br>当店はBike Shop Loop生田店からバイク屋 「BOGGY」へ名称変更致しました。<br>今後ともご愛顧を賜りますようお願い申し上げます。</p>

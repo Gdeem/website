@@ -1,0 +1,25 @@
+<!-- Displayed In max-width 560px ここから -->
+<div class="horizontal-card sp">
+  <div class="card">
+    <div class="row g-0">
+      <!-- StoreImage -->
+      <div class="col-md-4">
+        <%= picture_tag("store-front.webp", "store-front.jpg", :image => { class: "d-block w-100", alt:"store-front-image" }) %>
+      </div>
+      <!-- StoreIntroduction -->
+      <div class="col-md-8">
+        <div class="card-body">
+          <h3 class="card-title">BOGGY MOTOR CYCLES</h3>
+          <li>神奈川県川崎市多摩区生田8-17-10</li>
+          <p class="card-text">TEL:044-931-2102</p>
+          <p class="card-text">営業時間 11:00~19:00</p>
+        </div>
+      </div>
+    </div>
+    <!-- link to AccessPage Button -->
+    <button type="button" class="btn btn-outline-light">
+      <%= link_to '詳しくはこちら', homes_access_path %>
+    </button>
+  </div>
+</div>
+<!-- Displayed In max-width 560px ここまで -->
